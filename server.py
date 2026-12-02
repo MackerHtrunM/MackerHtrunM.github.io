@@ -18,6 +18,19 @@ class SiteHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(STATIC_ROOT), **kwargs)
 
+    def send_error(self, code, message=None, explain=None):
+        if code == 404:
+            page = STATIC_ROOT / "404.html"
+            if page.is_file():
+                payload = page.read_bytes()
+                self.send_response(404)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+                return
+        super().send_error(code, message, explain)
+
     def do_GET(self):
         parsed = urlsplit(self.path)
         if parsed.path.startswith("/api/content/"):

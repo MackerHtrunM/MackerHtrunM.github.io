@@ -4,7 +4,7 @@
 
   // Keep each page's existing structure; this only animates elements as they enter view.
   const revealTargets = document.querySelectorAll(
-    ".section-kicker, .intro-grid, .section-heading, .info-card, .theme-card, .portfolio-heading, .teaser, .article > *, .site-footer > *"
+    ".profile-note-card, .section-kicker, .intro-grid, .section-heading, .info-card, .theme-card, .portfolio-heading, .teaser, .article > *, .original-theme-card, .autumn-opening, .site-footer > *"
   );
   revealTargets.forEach((element, index) => {
     element.classList.add("reveal");
@@ -100,11 +100,30 @@
       if (scheduled) return;
       scheduled = true;
       window.requestAnimationFrame(() => {
-        const offset = Math.min(window.scrollY * 0.12, 70);
-        hero.style.backgroundPosition = `center calc(47% + ${offset}px)`;
+        const offset = Math.min(window.scrollY * 0.16, 110);
+        hero.style.setProperty("--hero-shift", `${offset}px`);
         scheduled = false;
       });
     }, { passive: true });
+  }
+
+  // Compact menu control keeps the original page routes available from every view.
+  const menuButton = document.querySelector(".menu-toggle");
+  if (menuButton) {
+    const menu = document.createElement("nav");
+    menu.className = "site-menu";
+    menu.id = menuButton.getAttribute("aria-controls") || "site-menu";
+    menu.setAttribute("aria-label", "網站目錄");
+    menu.innerHTML = '<a href="/">首頁</a><a href="/themes/">零散的筆記</a><a href="/portfolio/">作品集</a><a href="/blank-1/">404</a>';
+    document.body.append(menu);
+    const closeMenu = () => { menu.classList.remove("is-open"); menuButton.setAttribute("aria-expanded", "false"); };
+    menuButton.addEventListener("click", () => {
+      const open = menuButton.getAttribute("aria-expanded") !== "true";
+      menuButton.setAttribute("aria-expanded", String(open));
+      menu.classList.toggle("is-open", open);
+    });
+    document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeMenu(); });
+    document.addEventListener("click", (event) => { if (!menu.contains(event.target) && !menuButton.contains(event.target)) closeMenu(); });
   }
 
   // Small pointer tilt on the optional quote card, disabled for touch/reduced motion.
