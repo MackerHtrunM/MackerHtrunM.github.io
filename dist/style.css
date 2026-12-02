@@ -15,3 +15,10 @@
 @media(prefers-reduced-motion:reduce){.hero-letter{animation:none;opacity:1;filter:none;transform:none}.has-js .reveal{opacity:1;transform:none;transition:none}.cta svg,.hover-underline-animation:after,.button-layer-fill,.quote-card,.theme-card,.info-card,.teaser{transition:none}}
 @media(max-width:560px){.topbar{gap:10px}.wordmark{font-size:15px}.cta{font-size:10px;letter-spacing:.09em;gap:7px}.cta svg{width:20px}.back-link{padding-right:0}.quote-card{padding:24px 23px}.ig-tooltip{min-width:195px}}
 @media(max-width:650px){.page-preview{align-items:flex-start;flex-direction:column;gap:20px}}
+
+/* Compact footer spacing while preserving its two-column layout. */
+.site-footer{padding-top:40px;padding-bottom:40px;gap:32px}
+.site-footer h2{font-size:2rem;line-height:1.16;margin:8px 0 12px}
+.footer-note p{margin:0 0 14px}
+@media(max-width:850px){.site-footer{gap:24px;padding-top:32px;padding-bottom:32px}}
+@media(max-width:560px){.site-footer{gap:18px;padding-top:28px;padding-bottom:28px}}
