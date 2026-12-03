@@ -117,28 +117,44 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 .uiverse-button:hover .button_sl,.uiverse-button:focus-visible .button_sl{width:calc(100% + 18px)}
 .uiverse-button:hover .button_text,.uiverse-button:focus-visible .button_text{color:#fff}
 .uiverse-button:active{transform:translateY(2px)}
-/* Uiverse vinodjangid07/gentle-penguin-44 profile tooltip with green palette. */
-.tooltip-container{position:relative;display:inline-flex;cursor:pointer;transition:all .2s;font-size:17px;border-radius:10px}
-.tooltip{position:absolute;z-index:5;top:0;left:50%;width:max-content;max-width:min(300px,80vw);padding:8px;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,0) scale(.82);transition:all .3s ease}
-.tooltip .profile{background:#34493e;border:1px solid #8c9d8e;border-radius:10px 15px;padding:11px 13px;color:#f1f0e8;box-shadow:0 8px 20px #16241d48}
+/* Uiverse gentle-penguin-44 structure and layered hover animation, recolored to ENIGMA greens. */
+.site-footer .ig-contact{height:auto;display:flex;align-items:center;gap:16px;color:inherit;text-decoration:none}
+.site-footer .ig-message{font:12px/1.35 var(--sans);letter-spacing:.01em}
+.tooltip-container{position:relative;display:block;cursor:pointer;transition:all .2s;font-size:17px;border-radius:10px}
+.tooltip-container>.text{display:block;width:55px;height:55px}
+.tooltip{position:absolute;z-index:5;top:0;left:50%;width:max-content;max-width:min(300px,80vw);padding:10px;opacity:0;visibility:hidden;pointer-events:none;transform:translateX(-50%);transition:all .3s;border-radius:15px;box-shadow:inset 5px 5px 5px #16241d33,inset -5px -5px 15px #ffffff1a,5px 5px 15px #16241d4d,-5px -5px 15px #ffffff1a}
+.tooltip .profile{background:#34493e;border:1px solid #819587;border-radius:10px 15px;padding:10px;color:#f1f0e8}
 .tooltip .user{display:flex;align-items:center;gap:10px}
-.tooltip .img{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dce6d8;color:#385044;font:500 12px var(--mono);border:1px solid #aebcaf}
-.tooltip .details{display:grid;gap:1px;text-align:left}
-.tooltip .name{font:600 14px var(--serif);letter-spacing:.03em}
-.tooltip .username{font:11px var(--mono);color:#d3dfd1}
-.tooltip .about{font:11px/1.4 var(--sans);color:#dae3d8;margin-top:7px;padding-top:6px;border-top:1px solid #ffffff35}
-.ig-contact:hover .tooltip-container .tooltip,.ig-contact:focus-visible .tooltip-container .tooltip{top:-95px;opacity:1;visibility:visible;transform:translate(-50%,0) scale(1)}
-.ig-contact:hover .tooltip-container .ig-uiverse,.ig-contact:focus-visible .tooltip-container .ig-uiverse{transform:translateY(-2px) rotate(-7deg);background:#d7e1d6}
+.tooltip .img{width:50px;height:50px;flex:0 0 50px;border:1px solid #a6b7a8;border-radius:10px;display:grid;place-items:center;background:#e2e9de;color:#34493e;font:700 25px var(--sans)}
+.tooltip .details{display:flex;flex-direction:column;gap:0;text-align:left;color:#f1f0e8}
+.tooltip .name{font:700 17px var(--sans);color:#d8e4d7}
+.tooltip .username{font:12px var(--mono);color:#c6d6c8}
+.tooltip .about{color:#d7dfd5;padding-top:5px;font:12px/1.5 var(--sans)}
+.tooltip-container:hover .tooltip,.tooltip-container:focus-within .tooltip{top:-150px;opacity:1;visibility:visible;pointer-events:auto}
+.ig-contact .icon{position:relative;display:block;color:#fff;text-decoration:none}
+.ig-contact .layer{position:relative;width:55px;height:55px;transition:transform .3s}
+.ig-contact .icon:hover .layer,.ig-contact .icon:focus-visible .layer{transform:rotate(-35deg) skew(20deg)}
+.ig-contact .layer>span{position:absolute;top:0;left:0;width:100%;height:100%;border:1px solid #d1dfd2;border-radius:15px;transition:all .3s}
+.ig-contact .icon:hover .layer>span,.ig-contact .icon:focus-visible .layer>span{box-shadow:-1px 1px 3px #a8c2ad}
+.ig-contact .icon .text{position:absolute;left:50%;bottom:-5px;opacity:0;font:500 13px var(--sans);transform:translateX(-50%);transition:bottom .3s ease,opacity .3s ease}
+.ig-contact .icon:hover .text,.ig-contact .icon:focus-visible .text{bottom:-35px;opacity:1}
+.ig-contact .icon:hover .layer>span:nth-child(1),.ig-contact .icon:focus-visible .layer>span:nth-child(1){opacity:.2}
+.ig-contact .icon:hover .layer>span:nth-child(2),.ig-contact .icon:focus-visible .layer>span:nth-child(2){opacity:.4;transform:translate(5px,-5px)}
+.ig-contact .icon:hover .layer>span:nth-child(3),.ig-contact .icon:focus-visible .layer>span:nth-child(3){opacity:.6;transform:translate(10px,-10px)}
+.ig-contact .icon:hover .layer>span:nth-child(4),.ig-contact .icon:focus-visible .layer>span:nth-child(4){opacity:.8;transform:translate(15px,-15px)}
+.ig-contact .icon:hover .layer>span:nth-child(5),.ig-contact .icon:focus-visible .layer>span:nth-child(5){opacity:1;transform:translate(20px,-20px)}
+.ig-contact .instagramSVG{display:grid;place-items:center;background:#40564c;color:#f1f0e8}
+.ig-contact .instagram-camera{position:relative;width:25px;height:25px;border:2px solid #f1f0e8;border-radius:7px}
+.ig-contact .instagram-camera:before{content:"";position:absolute;width:9px;height:9px;border:2px solid #f1f0e8;border-radius:50%;left:6px;top:6px}
+.ig-contact .instagram-camera:after{content:"";position:absolute;width:3px;height:3px;border-radius:50%;background:#f1f0e8;right:4px;top:4px}
+@media(max-width:760px){.site-footer .ig-contact{gap:10px}.site-footer .ig-message{max-width:170px;font-size:11px}.tooltip{max-width:80vw}.tooltip .username{font-size:10px}}
 @media(max-width:760px){.thoughts-section>.section-wrap{width:calc(100% - 36px)}.home-theme-preview{grid-template-columns:1fr}}
 /* Desktop theme preview scale based on the supplied wide-screen reference. */
 .thoughts-section>.section-wrap{width:min(2200px,calc(100% - max(12vw,88px)))}
 .home-theme-preview{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
 .home-theme-preview>img{aspect-ratio:1/1;object-fit:cover}
 @media(max-width:760px){.thoughts-section>.section-wrap{width:calc(100% - 36px)}}
-/* Hover plaque echoes the tilted Instagram tag in the provided screenshot while retaining the Uiverse profile tooltip content. */
-.tooltip:before{content:"Instagram";position:absolute;left:50%;top:-15px;z-index:6;white-space:nowrap;padding:6px 16px;border:1px solid #9eac9f;border-radius:9px;background:#34493e;color:#f1f0e8;font:500 13px var(--mono);letter-spacing:.04em;box-shadow:0 6px 14px #16241d35;transform:translateX(-50%) rotate(-7deg);transform-origin:center}
-.tooltip:after{content:"";position:absolute;left:50%;bottom:-1px;z-index:4;width:22px;height:17px;background:#34493e;border-left:1px solid #8c9d8e;border-right:1px solid #8c9d8e;transform:translate(-50%,0) rotate(-7deg);transform-origin:top center}
-@media(prefers-reduced-motion:reduce){.tooltip,.ig-uiverse,.uiverse-button .button_sl{transition:none}}
+@media(prefers-reduced-motion:reduce){.tooltip,.ig-contact .layer,.ig-contact .layer>span,.ig-contact .icon .text,.uiverse-button .button_sl{transition:none}}
 .home-theme-preview{max-width:none;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
 .home-theme-copy h2{font-size:clamp(40px,4.4vw,100px)}
 @media(max-width:760px){.home-theme-preview{grid-template-columns:1fr}}
