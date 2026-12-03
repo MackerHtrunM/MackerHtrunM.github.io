@@ -107,6 +107,21 @@
     }, { passive: true });
   }
 
+  // On compact layouts, preserve the Wix horizontal card row with Comfort Zone centered.
+  const infoTrack = document.querySelector(".circle-section .info-grid");
+  const comfortCard = infoTrack?.querySelector(".info-card:nth-child(2)");
+  const compactCards = window.matchMedia("(max-width: 850px)");
+  const centerComfortCard = () => {
+    if (!infoTrack || !comfortCard || !compactCards.matches) return;
+    const trackBox = infoTrack.getBoundingClientRect();
+    const cardBox = comfortCard.getBoundingClientRect();
+    infoTrack.scrollLeft += cardBox.left - trackBox.left - (trackBox.width - cardBox.width) / 2;
+  };
+  if (infoTrack && comfortCard) {
+    window.requestAnimationFrame(centerComfortCard);
+    window.addEventListener("resize", () => window.requestAnimationFrame(centerComfortCard), { passive: true });
+  }
+
   // Compact menu control keeps the original page routes available from every view.
   const menuButton = document.querySelector(".menu-toggle");
   if (menuButton) {

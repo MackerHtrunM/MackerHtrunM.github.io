@@ -190,3 +190,32 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 @media(max-width:760px){.profile-intro .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
 @media(max-width:760px){.profile-intro .tooltip,.profile-intro .tooltip-container:hover .tooltip,.profile-intro .tooltip-container:focus-within .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
 @media(max-width:760px){.notfound-social .tooltip,.notfound-social .tooltip-container:hover .tooltip,.notfound-social .tooltip-container:focus-within .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
+
+/* Restore the original side-by-side profile layout at tablet and desktop widths. */
+@media (min-width:561px) and (max-width:900px){
+  .profile-split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px}
+  .profile-split>.intro-copy h2{font-size:clamp(38px,6vw,50px)}
+  .profile-note-card{min-height:500px}
+}
+.profile-intro .ig-contact{width:100%}
+.profile-intro .ig-message{max-width:min(220px,calc(100% - 65px))}
+
+/* Match the Wix info cards: keep the three-card row and center Comfort Zone on narrow screens. */
+@media(max-width:850px){
+  .circle-section .info-grid{
+    display:flex;flex-wrap:nowrap;gap:18px;overflow-x:auto;overflow-y:hidden;
+    width:100vw;margin-left:calc(50% - 50vw);padding-inline:56px;
+    scroll-snap-type:x mandatory;scroll-padding-inline:56px;
+    overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none
+  }
+  .circle-section .info-grid::-webkit-scrollbar{display:none}
+  .circle-section .info-card{
+    flex:0 0 min(600px,calc(100vw - 112px));min-height:0;aspect-ratio:1/1;
+    scroll-snap-align:center;padding:clamp(22px,4vw,32px)
+  }
+}
+@media(max-width:560px){.circle-section .info-card{aspect-ratio:auto;min-height:420px}}
+@media(max-width:712px){.circle-section .info-grid{padding-inline:56px}}
+
+/* Nudge the tiny Instagram flash dot toward the upper-right corner. */
+.ig-contact .instagram-camera:after{right:2px;top:2px}
