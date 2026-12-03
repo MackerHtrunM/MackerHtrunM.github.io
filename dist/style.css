@@ -158,3 +158,15 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 .home-theme-preview{max-width:none;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
 .home-theme-copy h2{font-size:clamp(40px,4.4vw,100px)}
 @media(max-width:760px){.home-theme-preview{grid-template-columns:1fr}}
+
+/* Align all writing cards to the same 1 cm inset. */
+.themes-list .original-theme-card{justify-content:flex-start;align-content:flex-start;padding:1cm}
+.teaser{justify-content:flex-start;padding:1cm}
+.teaser:before{background:linear-gradient(180deg,rgba(20,28,26,.58) 0%,rgba(20,28,26,.34) 72%,rgba(20,28,26,.56) 100%)}
+@media(max-width:760px){.themes-list .original-theme-card,.teaser{padding:1cm}}
+
+/* Give the layered Instagram icon its full footprint inside the footer. */
+.site-footer{height:auto;min-height:71px;padding-top:8px;padding-bottom:8px;align-items:center;overflow:visible}
+.site-footer .ig-contact{height:55px;min-height:55px;align-items:center}
+.site-footer .tooltip-container{width:55px;height:55px;flex:0 0 55px}
+.notfound-social .ig-contact{height:55px;align-items:center}
