@@ -219,3 +219,11 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 
 /* Nudge the tiny Instagram flash dot toward the upper-right corner. */
 .ig-contact .instagram-camera:after{right:2px;top:2px}
+
+/* Match the original Wix Comfort Zone card: summary first, then plain stacked tags. */
+.info-card>h3{font:25px var(--serif);font-weight:400}
+.comfort-card>h3{margin:0 0 20px}
+.comfort-card .comfort-summary{font:18px/1.55 var(--serif);font-size:18px;margin:0 0 18px;color:var(--ink)}
+.comfort-card .tag-list{display:block;margin:0 0 8px}
+.comfort-card .tag-list span{display:block;border:0;padding:0;color:var(--ink);font:19px/1.4 var(--serif);letter-spacing:0}
+.comfort-card .comfort-description{font:19px/1.5 var(--serif);margin:0;color:var(--ink)}
