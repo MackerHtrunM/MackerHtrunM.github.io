@@ -170,3 +170,23 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 .site-footer .ig-contact{height:55px;min-height:55px;align-items:center}
 .site-footer .tooltip-container{width:55px;height:55px;flex:0 0 55px}
 .notfound-social .ig-contact{height:55px;align-items:center}
+
+/* Keep the lens ring mathematically centered in every CSS Instagram mark. */
+.ig-contact .instagram-camera:before{left:50%;top:50%;transform:translate(-50%,-50%)}
+.tooltip .img .instagram-camera{border-color:#34493e}
+.tooltip .img .instagram-camera:before{border-color:#34493e}
+.tooltip .img .instagram-camera:after{background:#34493e}
+.profile-intro .ig-contact{height:auto;margin-top:24px;align-items:center}
+.site-footer,.notfound-footer{background:#66716d}
+.site-footer .copyright,.notfound-footer .copyright{display:inline}
+.profile-intro .ig-contact{flex-wrap:wrap;gap:10px}
+@media(max-width:420px){.profile-intro .ig-message{white-space:normal;max-width:min(100%,200px)}}
+/* Preserve the white avatar tile and keep the Instagram mark aligned beside the INTP label. */
+.tooltip .img{background:#f1f0e8}
+.profile-intro .ig-contact{flex-wrap:nowrap;align-items:center}
+.profile-intro .ig-message{max-width:220px;white-space:normal;line-height:1.35}
+@media(max-width:420px){.profile-intro .ig-message{max-width:min(200px,calc(100vw - 112px))}}
+/* Keep the hover card inside narrow viewports while anchoring its right edge to the icon. */
+@media(max-width:760px){.profile-intro .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
+@media(max-width:760px){.profile-intro .tooltip,.profile-intro .tooltip-container:hover .tooltip,.profile-intro .tooltip-container:focus-within .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
+@media(max-width:760px){.notfound-social .tooltip,.notfound-social .tooltip-container:hover .tooltip,.notfound-social .tooltip-container:focus-within .tooltip{left:auto;right:0;max-width:calc(100vw - 32px);transform:none}}
