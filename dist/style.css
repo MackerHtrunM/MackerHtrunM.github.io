@@ -239,3 +239,7 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 .autumn-perfume{display:block;width:min(72%,900px);height:auto;margin:0 auto}
 @media(max-width:1100px){.autumn-heading h1{white-space:normal}}
 @media(max-width:760px){.autumn-page{padding:0 20px 75px}.autumn-opening{grid-template-columns:1fr;gap:34px;margin-bottom:60px}.autumn-cover{width:min(100%,666px);height:auto;max-height:none;aspect-ratio:666/809;margin:0 auto;object-fit:contain}.autumn-heading h1{font-size:clamp(48px,12vw,76px);white-space:normal}.autumn-heading .autumn-tagline{margin:0 0 42px}.autumn-perfume{width:min(80%,560px)}}
+
+/* Align the Autumn cover to the perfume photo’s lower edge on desktop. */
+@media(min-width:761px){.autumn-opening{align-items:end}}
+@media(max-width:760px){.autumn-opening{align-items:start}}
