@@ -114,7 +114,7 @@
     menu.className = "site-menu";
     menu.id = menuButton.getAttribute("aria-controls") || "site-menu";
     menu.setAttribute("aria-label", "網站目錄");
-    menu.innerHTML = '<a href="/">首頁</a><a href="/themes/">零散的筆記</a><a href="/portfolio/">作品集</a><a href="/blank-1/">404</a>';
+    menu.innerHTML = '<a href="/themes/">零散筆記</a><a href="/portfolio/">作品集</a>';
     document.body.append(menu);
     const closeMenu = () => { menu.classList.remove("is-open"); menuButton.setAttribute("aria-expanded", "false"); };
     menuButton.addEventListener("click", () => {

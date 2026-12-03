@@ -41,3 +41,104 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 .autumn-page{padding:55px max(5.2vw,28px) 110px;background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%)}.autumn-page>.crumbs{max-width:1340px;margin:0 auto 28px}.autumn-opening{max-width:1340px;margin:0 auto 90px;display:grid;grid-template-columns:minmax(300px,48%) 1fr;gap:5.4vw;align-items:center}.autumn-cover{display:block;width:100%;height:auto;object-fit:contain}.autumn-heading h1{font:clamp(50px,7vw,105px)/1.12 var(--serif);font-weight:400;letter-spacing:-.035em;margin:10px 0 35px}.autumn-rule{height:1px;background:#2b34302f;width:100%;margin-bottom:24px}.autumn-heading>p:last-child{font:clamp(17px,2vw,25px)/1.7 var(--serif);max-width:620px}.autumn-body{max-width:760px;margin:0 auto}.autumn-body>div{margin-top:0}.autumn-body p{font:18px/2.1 var(--serif);margin:0 0 24px}.autumn-body .closing{font-size:21px;text-align:center;margin:48px 0}.autumn-return-wrap{margin-top:94px!important}.autumn-return-wrap .backlink{display:inline-block;color:#3e4b46;text-underline-offset:5px}
 .error-page{min-height:calc(100svh - 124px);display:grid;place-items:center;background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);text-align:center}.error-content .eyebrow{color:#65746c}.error-content h1{font:clamp(150px,30vw,360px)/.8 var(--serif);font-weight:400;margin:20px 0 42px}.error-content>a{color:#3d5149;font:14px var(--mono);text-underline-offset:5px}
 @media(max-width:760px){.topbar{height:60px}.home-theme-preview{grid-template-columns:1fr;gap:35px}.home-theme-preview>img{max-height:560px;object-fit:cover}.home-theme-copy h2{white-space:normal}.home-theme-copy h3{margin:44px 0 25px}.profile-note.section-wrap{width:calc(100% - 36px);padding:32px 0 46px}.profile-note-card{min-height:0;padding:32px 25px 30px;border-radius:18px}.profile-name{margin-bottom:28px}.profile-quotes{margin:0;font-size:18px}.profile-quotes p{margin-bottom:25px}.site-footer{padding:8px 16px;min-height:58px}.ig-message{max-width:105px;font-size:11px}.ig-handle{font-size:11px}.copyright{display:none}.themes-page{padding:48px 20px 70px}.themes-list{grid-template-columns:1fr;margin-top:36px}.original-theme-card{min-height:250px;padding:28px}.themes-note img{height:220px}.autumn-page{padding:35px 20px 75px}.autumn-opening{grid-template-columns:1fr;gap:34px;margin-bottom:60px}.autumn-cover{width:min(100%,666px);margin:auto}.autumn-heading h1{font-size:clamp(48px,12vw,76px)}.autumn-body p{font-size:17px}}
+
+/* Final desktop fidelity pass: profile columns, restrained selected theme scale, and the original hover-only Instagram tag. */
+.profile-intro.section-wrap{width:min(1440px,calc(100% - 64px));padding-top:72px;padding-bottom:105px}
+.profile-split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(36px,5vw,76px);align-items:stretch}
+.profile-split>.intro-copy{max-width:unset;align-self:center}
+.profile-split>.intro-copy h2{font-size:clamp(42px,5.2vw,74px);line-height:1.28}
+.profile-note-card{min-height:500px;padding:46px clamp(30px,4vw,64px) 32px;border-radius:22px;background:linear-gradient(90deg,rgba(239,236,226,.78),rgba(239,236,226,.78)),url('/assets/portrait-collage.png') center/cover;display:flex;flex-direction:column;justify-content:center}
+.profile-name{font-size:clamp(27px,2.2vw,38px);margin:0 0 28px}
+.profile-quotes{max-width:unset;margin-left:0;font-size:clamp(17px,1.35vw,21px);line-height:1.7}
+.profile-quotes p{margin-bottom:24px}
+.works-count{margin-top:4px}
+.home-theme-preview{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,4vw,62px);max-width:1440px;margin-inline:auto}
+.home-theme-preview>img{aspect-ratio:1.02/1;object-fit:cover}
+.home-theme-copy h2{font-size:clamp(42px,4.5vw,68px);line-height:1.12;white-space:normal;margin:5px 0 28px}
+.home-theme-copy h3{font-size:clamp(38px,4.3vw,62px);margin:46px 0 22px}
+.uiverse-button{--button-bg:#40564c;--button-shadow:#283a32;position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:190px;height:62px;padding:4px;background:var(--button-shadow);color:#f2f1e8;text-decoration:none;font-family:var(--serif);font-size:20px;overflow:hidden}
+.uiverse-button .button_sl{position:absolute;inset:0 auto 0 -110%;width:100%;background:#829888;transform:skew(-18deg);transition:left .45s cubic-bezier(.3,.8,.3,1)}
+.uiverse-button .button_text{position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;background:var(--button-bg);transition:color .3s}
+.uiverse-button:hover .button_sl,.uiverse-button:focus-visible .button_sl{left:0}
+.uiverse-button:hover .button_text,.uiverse-button:focus-visible .button_text{color:#fff}
+.uiverse-button:active{transform:translateY(2px)}
+.teaser:first-child{background-position:center 15%}
+.teaser .pill{display:grid;gap:3px;width:max-content;max-width:100%;background:rgba(38,48,44,.3)}
+.pill>span{display:block}
+.site-footer{min-height:58px;height:58px;padding:6px max(calc((100% - 1160px)/2),32px);gap:18px;display:flex;align-items:center;justify-content:space-between;overflow:visible}
+.ig-contact{height:40px;display:flex;align-items:center;gap:11px;position:relative;color:inherit;text-decoration:none}
+.ig-message{font-size:12px;white-space:nowrap}
+.ig-uiverse{position:relative;width:36px;height:36px;border:0;border-radius:11px;background:#e8ede3;display:grid;place-items:center;box-shadow:0 3px 10px #25332b42;transition:transform .35s cubic-bezier(.2,1.6,.4,1),background .25s}
+.ig-camera{width:19px;height:19px;border:2px solid #53695c;border-radius:6px;position:relative}
+.ig-camera:before{content:"";position:absolute;width:6px;height:6px;border:1.7px solid #53695c;border-radius:50%;left:4.5px;top:4.5px}
+.ig-camera:after{content:"";position:absolute;width:3px;height:3px;background:#53695c;border-radius:50%;right:2px;top:2px}
+.ig-tooltip{position:absolute;left:50%;bottom:calc(100% + 8px);z-index:2;min-width:180px;padding:8px 13px 9px;border:1px solid #89968b;border-radius:10px;background:#34493e;color:#f3f1e8;text-align:left;font:13px var(--mono);opacity:0;visibility:hidden;transform:translate(-50%,10px) rotate(-7deg);transform-origin:bottom center;transition:opacity .2s,transform .3s cubic-bezier(.2,1.4,.4,1),visibility .2s}
+.ig-tooltip:after{content:"";position:absolute;left:50%;top:100%;width:30px;height:17px;background:#34493e;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transform:translateX(-50%)}
+.ig-tooltip strong,.ig-tooltip small{display:block;position:relative;z-index:1;white-space:nowrap}
+.ig-tooltip small{font:11px var(--mono);margin-top:2px}
+.ig-contact:hover .ig-uiverse,.ig-contact:focus-visible .ig-uiverse{transform:translateY(-2px) rotate(-7deg);background:#d7e1d6}
+.ig-contact:hover .ig-tooltip,.ig-contact:focus-visible .ig-tooltip{opacity:1;visibility:visible;transform:translate(-50%,0) rotate(-7deg)}
+.original-error-page{height:calc(100svh - 124px);min-height:590px;position:relative;background:linear-gradient(112deg,#eee9df 0%,#d5dbd8 55%,#a1b2b2 100%)}
+.error-crumb{position:absolute;right:max(5vw,28px);top:32px;display:flex;align-items:center;gap:10px;margin:0;color:#61716a;font:12px var(--mono)}
+.error-crumb a{width:18px;height:18px;color:inherit;display:grid;place-items:center}
+.crumb-house{width:10px;height:10px;border:1px solid currentColor;border-top:0;position:relative;display:block;margin-top:4px}
+.crumb-house:before{content:"";position:absolute;left:-2px;top:-5px;width:10px;height:10px;border-left:1px solid currentColor;border-top:1px solid currentColor;transform:rotate(45deg)}
+.error-crumb>span:last-child{letter-spacing:.08em}
+@media(max-width:900px){.profile-split{grid-template-columns:1fr;gap:32px}.profile-split>.intro-copy h2{font-size:clamp(42px,7vw,68px)}.profile-note-card{min-height:0}.home-theme-preview{grid-template-columns:minmax(260px,.85fr) 1fr}.home-theme-copy h2{font-size:clamp(38px,5.2vw,56px)}}
+@media(max-width:760px){.profile-intro.section-wrap{width:calc(100% - 36px);padding:48px 0 64px}.profile-split{gap:22px}.profile-note-card{padding:28px 23px 25px;border-radius:18px}.home-theme-preview{grid-template-columns:1fr;gap:30px}.home-theme-preview>img{aspect-ratio:1/1;max-height:560px}.home-theme-copy h2{font-size:clamp(40px,10vw,62px)}.home-theme-copy h3{font-size:clamp(36px,9vw,52px);margin:38px 0 18px}.site-footer{min-height:58px;height:58px;padding:6px 16px}.ig-message{max-width:none;font-size:11px}.copyright{display:none}.original-error-page{height:calc(100svh - 118px);min-height:480px}.error-crumb{top:22px}}
+@media(max-width:420px){.ig-message{white-space:normal;max-width:130px}.ig-tooltip{min-width:165px}.profile-quotes{font-size:17px}}
+/* The 404 route follows the original Wix artwork and footer composition. */
+.notfound-header{height:66px;background:#66716d;display:flex;align-items:center;justify-content:flex-end;padding:0 max(5.2vw,28px)}
+.notfound-crumb{display:flex;align-items:center;gap:9px;color:#f0efe8;font:13px var(--serif);margin:0}
+.notfound-crumb a{height:20px;width:20px;color:inherit;display:grid;place-items:center}
+.original-error-page{height:auto;min-height:0;aspect-ratio:1495/1052;background:#eeeae0 url('/assets/404-page.png') center center/cover no-repeat}
+.notfound-footer{min-height:100px;padding:14px max(calc((100% - 1160px)/2),32px);background:#66716d;color:#f0efe8;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 30px}
+.notfound-social{display:grid;gap:3px}
+.notfound-social .ig-contact{width:max-content;height:40px}
+.notfound-social .ig-message{font:16px var(--serif)}
+.notfound-social>p{margin:0;font:12px var(--serif);color:#e2e6e0}
+.notfound-footer .copyright{grid-column:2;grid-row:1/-1;font:10px var(--mono);color:#e2e6e0}
+@media(max-width:760px){.notfound-header{height:60px}.original-error-page{aspect-ratio:auto;height:calc(100svh - 164px);min-height:420px;background-size:cover}.notfound-footer{min-height:90px;padding:10px 16px;grid-template-columns:1fr}.notfound-footer .copyright{grid-column:1;grid-row:auto}.notfound-social .ig-message{font-size:14px}}
+/* Match the original selected-theme desktop width while keeping its compact type hierarchy. */
+.thoughts-section>.section-wrap{width:min(1740px,calc(100% - max(10vw,72px)))}
+.home-theme-preview{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+.home-theme-copy h2{font-size:clamp(40px,4.1vw,68px)}
+.original-404-tile{background:linear-gradient(145deg,#29353444,#29353444),url('/assets/404-page.png') center/cover no-repeat}
+.tile-caption{display:none}
+.themes-note{grid-column:1/-1}
+/* Uiverse mrhyddenn/tricky-baboon-12 layered slide button, colored in the site greens. */
+.uiverse-button.button{appearance:none;border:0;background:transparent;color:#eff1e9;cursor:pointer;position:relative;display:inline-flex;padding:8px;margin:0;text-transform:none;font:20px var(--serif);letter-spacing:0;min-width:190px;height:70px;overflow:visible;box-shadow:none}
+.uiverse-button .button_lg{position:relative;display:block;width:100%;height:100%;padding:4px;background:#293a32;overflow:hidden;box-shadow:inset 0 0 0 1px #283a32}
+.uiverse-button .button_lg:before,.uiverse-button .button_lg:after{content:"";position:absolute;z-index:2;pointer-events:none;background:#e9eee4;transition:all .2s ease}
+.uiverse-button .button_lg:before{top:0;left:0;width:2px;height:2px}
+.uiverse-button .button_lg:after{right:0;bottom:0;width:4px;height:4px}
+.uiverse-button .button_sl{position:absolute;z-index:0;top:0;bottom:-1px;left:-8px;width:0;background:#849b8b;transform:skew(-15deg);transition:all .32s ease}
+.uiverse-button .button_text{position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;background:#40564c;color:#f4f2e8;transition:color .2s ease}
+.uiverse-button:hover .button_sl,.uiverse-button:focus-visible .button_sl{width:calc(100% + 18px)}
+.uiverse-button:hover .button_text,.uiverse-button:focus-visible .button_text{color:#fff}
+.uiverse-button:active{transform:translateY(2px)}
+/* Uiverse vinodjangid07/gentle-penguin-44 profile tooltip with green palette. */
+.tooltip-container{position:relative;display:inline-flex;cursor:pointer;transition:all .2s;font-size:17px;border-radius:10px}
+.tooltip{position:absolute;z-index:5;top:0;left:50%;width:max-content;max-width:min(300px,80vw);padding:8px;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,0) scale(.82);transition:all .3s ease}
+.tooltip .profile{background:#34493e;border:1px solid #8c9d8e;border-radius:10px 15px;padding:11px 13px;color:#f1f0e8;box-shadow:0 8px 20px #16241d48}
+.tooltip .user{display:flex;align-items:center;gap:10px}
+.tooltip .img{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dce6d8;color:#385044;font:500 12px var(--mono);border:1px solid #aebcaf}
+.tooltip .details{display:grid;gap:1px;text-align:left}
+.tooltip .name{font:600 14px var(--serif);letter-spacing:.03em}
+.tooltip .username{font:11px var(--mono);color:#d3dfd1}
+.tooltip .about{font:11px/1.4 var(--sans);color:#dae3d8;margin-top:7px;padding-top:6px;border-top:1px solid #ffffff35}
+.ig-contact:hover .tooltip-container .tooltip,.ig-contact:focus-visible .tooltip-container .tooltip{top:-95px;opacity:1;visibility:visible;transform:translate(-50%,0) scale(1)}
+.ig-contact:hover .tooltip-container .ig-uiverse,.ig-contact:focus-visible .tooltip-container .ig-uiverse{transform:translateY(-2px) rotate(-7deg);background:#d7e1d6}
+@media(max-width:760px){.thoughts-section>.section-wrap{width:calc(100% - 36px)}.home-theme-preview{grid-template-columns:1fr}}
+/* Desktop theme preview scale based on the supplied wide-screen reference. */
+.thoughts-section>.section-wrap{width:min(2200px,calc(100% - max(12vw,88px)))}
+.home-theme-preview{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+.home-theme-preview>img{aspect-ratio:1/1;object-fit:cover}
+@media(max-width:760px){.thoughts-section>.section-wrap{width:calc(100% - 36px)}}
+/* Hover plaque echoes the tilted Instagram tag in the provided screenshot while retaining the Uiverse profile tooltip content. */
+.tooltip:before{content:"Instagram";position:absolute;left:50%;top:-15px;z-index:6;white-space:nowrap;padding:6px 16px;border:1px solid #9eac9f;border-radius:9px;background:#34493e;color:#f1f0e8;font:500 13px var(--mono);letter-spacing:.04em;box-shadow:0 6px 14px #16241d35;transform:translateX(-50%) rotate(-7deg);transform-origin:center}
+.tooltip:after{content:"";position:absolute;left:50%;bottom:-1px;z-index:4;width:22px;height:17px;background:#34493e;border-left:1px solid #8c9d8e;border-right:1px solid #8c9d8e;transform:translate(-50%,0) rotate(-7deg);transform-origin:top center}
+@media(prefers-reduced-motion:reduce){.tooltip,.ig-uiverse,.uiverse-button .button_sl{transition:none}}
+.home-theme-preview{max-width:none;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.home-theme-copy h2{font-size:clamp(40px,4.4vw,100px)}
+@media(max-width:760px){.home-theme-preview{grid-template-columns:1fr}}
