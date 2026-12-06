@@ -44,6 +44,7 @@ body{background:linear-gradient(112deg,#f3ece1 0%,#d1d6d1 52%,#93a6a6 100%);back
 
 /* Final desktop fidelity pass: profile columns, restrained selected theme scale, and the original hover-only Instagram tag. */
 .profile-intro.section-wrap{width:min(1440px,calc(100% - 64px));padding-top:72px;padding-bottom:105px}
+@media(min-width:761px){.circle-section>.section-wrap{width:min(1440px,calc(100% - 64px))}}
 .profile-split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(36px,5vw,76px);align-items:stretch}
 .profile-split>.intro-copy{max-width:unset;align-self:center}
 .profile-split>.intro-copy h2{font-size:clamp(42px,5.2vw,74px);line-height:1.28}
