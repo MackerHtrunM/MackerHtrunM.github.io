@@ -76,8 +76,10 @@ def main():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir(parents=True)
-    # Keep a list of upcoming chapter slots, including the next unpublished chapter.
-    count = max(34, max(chapters, default=0) + 1)
+    # Publish consecutive chapters and show only the next unfinished slot.
+    count = 1
+    while count in chapters:
+        count += 1
     links = []
     for number in range(1, count + 1):
         label = '' if number in chapters else ' aria-label="第%d章，尚未更新"' % number
@@ -85,7 +87,8 @@ def main():
     listing = (breadcrumb("章節列表") + '<h1 class="chapter-list-title">章節列表</h1>'
                + '<ol class="chapter-list">' + ''.join(links) + '</ol>')
     (DIST / "blank-1" / "index.html").write_text(page("章節列表", listing), encoding="utf-8")
-    for number, content in sorted(chapters.items()):
+    for number in range(1, count):
+        content = chapters[number]
         directory = OUTPUT / str(number)
         directory.mkdir()
         tools = ('<div class="reader-tools" aria-label="閱讀設定">'
