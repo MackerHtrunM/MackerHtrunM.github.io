@@ -52,7 +52,7 @@ def page(title, body):
     return f'''<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} | {TITLE}</title><link rel="stylesheet" href="/novel.css?v=1">
+<title>{escape(title)} | {TITLE}</title><link rel="stylesheet" href="/novel.css?v=2">
 </head><body><main class="novel-page">{body}</main>
 <script src="/novel.js?v=1" defer></script></body></html>'''
 
