@@ -1,0 +1,23 @@
+:root{color-scheme:light;--paper:#f0eee8;--ink:#181a19;--link:#985a3b;--rule:#dcd9d1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,'Noto Sans TC',sans-serif;line-height:1.8}
+.novel-page{width:min(1120px,calc(100% - 64px));margin:0 auto;padding:28px 0 80px}
+.novel-crumb{display:flex;flex-wrap:wrap;align-items:center;gap:9px;border-bottom:1px solid var(--rule);padding:0 0 20px;font-size:15px;color:var(--link)}
+.novel-crumb a,.chapter-list a,.chapter-nav a{color:var(--link);text-decoration:none}
+.novel-crumb a:hover,.chapter-list a:hover,.chapter-nav a:hover{text-decoration:underline}
+.chapter-list-title,.reader-title{text-align:center;font-weight:500;line-height:1.4}
+.chapter-list-title{font-size:clamp(24px,3vw,36px);margin:32px 0 26px}
+.chapter-list-title::before,.chapter-list-title::after{content:'❧';color:#77766e;font-size:.8em;margin:0 .8em}
+.chapter-list-title::after{display:inline-block;transform:scaleX(-1)}
+.chapter-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.chapter-list li{border-bottom:1px dashed var(--rule)}
+.chapter-list a{display:block;padding:11px 20px;font-size:18px}
+.reader-title{font-size:clamp(32px,4vw,48px);margin:34px 0 20px}
+.reader-tools{display:flex;justify-content:center;gap:10px;margin:0 0 28px}
+.reader-tools button{background:transparent;color:var(--link);border:1px solid currentColor;border-radius:5px;padding:4px 10px;font:inherit;font-size:15px;cursor:pointer}
+.reader-tools button[aria-pressed=true]{font-weight:bold}
+.chapter-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-block:1px solid var(--rule);padding:14px 0;font-size:17px}
+.chapter-nav [aria-disabled=true]{opacity:.55}
+.chapter-body{max-width:760px;margin:38px auto;white-space:pre-wrap;overflow-wrap:anywhere;font:var(--reading-size,20px)/2 Georgia,'Noto Serif TC',serif}
+body.night{color-scheme:dark;--paper:#232825;--ink:#e3e0d7;--link:#e2a680;--rule:#424a44}
+@media(max-width:600px){.novel-page{width:calc(100% - 32px);padding-top:18px}.chapter-list a{padding:10px 8px;font-size:16px}.chapter-nav{font-size:15px}.chapter-body{margin:24px auto}}
